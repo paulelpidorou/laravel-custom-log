@@ -28,11 +28,6 @@ use function count;
 use function request;
 use const DIRECTORY_SEPARATOR;
 
-use function app;
-use function array_filter;
-use function count;
-use function request;
-
 final class CustomLog implements LoggerInterface
 {
     private string $name;
