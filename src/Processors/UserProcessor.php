@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\Custom\Logs\Processors;
+namespace PaulElpidorou\CustomLog\Processors;
 
 use Illuminate\Support\Facades\DB;
 use Monolog\Logger;

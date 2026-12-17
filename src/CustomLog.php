@@ -3,18 +3,6 @@
 namespace PaulElpidorou\CustomLog;
 
 
-use PaulElpidorou\CustomLog\Formatters\CustomFormatter;
-use PaulElpidorou\CustomLog\Processors\RequestProcessor;
-use Throwable;
-use function app;
-
-use App\Custom\Logs\Processors\UserProcessor;
-
-use function array_filter;
-use function count;
-
-use const DIRECTORY_SEPARATOR;
-
 use Illuminate\Support\Str;
 use Log;
 use Monolog\Level;
@@ -27,14 +15,18 @@ use Monolog\Processor\ProcessorInterface;
 use Monolog\Processor\PsrLogMessageProcessor;
 use Monolog\Processor\TagProcessor;
 use Monolog\Processor\WebProcessor;
+use PaulElpidorou\CustomLog\Processors\RequestProcessor;
+use PaulElpidorou\CustomLog\Processors\UserProcessor;
 use Psr\Log\InvalidArgumentException;
 use Psr\Log\LoggerInterface;
-
-use function request;
-use function storage_path;
-
 use Stringable;
+use Throwable;
 use UnexpectedValueException;
+use function app;
+use function array_filter;
+use function count;
+use function request;
+use const DIRECTORY_SEPARATOR;
 
 final class CustomLog implements LoggerInterface
 {
