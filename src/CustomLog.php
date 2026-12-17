@@ -2,6 +2,7 @@
 
 namespace PaulElpidorou\CustomLog;
 
+use const DIRECTORY_SEPARATOR;
 
 use Illuminate\Support\Str;
 use Log;
@@ -22,11 +23,11 @@ use Psr\Log\LoggerInterface;
 use Stringable;
 use Throwable;
 use UnexpectedValueException;
+
 use function app;
 use function array_filter;
 use function count;
 use function request;
-use const DIRECTORY_SEPARATOR;
 
 final class CustomLog implements LoggerInterface
 {
